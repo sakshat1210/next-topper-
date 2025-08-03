@@ -1,0 +1,110 @@
+/* Reset and basics */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  background: #2b2bff;
+  color: white;
+  padding: 40px 0;
+  text-align: center;
+}
+header h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+header p {
+  font-size: 18px;
+}
+
+/* Hero Section */
+.hero {
+  background: white;
+  padding: 50px 20px;
+  text-align: center;
+}
+.hero h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+.hero p {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+.price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #2b2bff;
+  margin: 20px 0;
+}
+button {
+  background: #2b2bff;
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+button:hover {
+  background: #1a1acc;
+}
+
+/* Features */
+.features {
+  background: #f0f0f0;
+  padding: 40px 20px;
+}
+.features h3 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+.features ul {
+  list-style: none;
+  padding-left: 0;
+}
+.features li {
+  font-size: 18px;
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+
+/* Payment */
+.payment {
+  background: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+.payment h3 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+.qr-img {
+  width: 200px;
+  margin: 20px 0;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #ddd;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 14px;
+}

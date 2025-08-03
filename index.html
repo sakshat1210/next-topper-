@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Next Topper | Class 11 PCM Course</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Next Topper</h1>
+      <p>Your gateway to mastering Class 11 PCM</p>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Class 11 PCM Full Year Online Course</h2>
+      <p>Learn Physics, Chemistry, and Maths with top educators. Structured syllabus, recorded lectures, live doubt clearing, and more.</p>
+      <p class="price">Course Price: ₹4000</p>
+      <button id="buyNowBtn">Buy Now</button>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="container">
+      <h3>What's Included</h3>
+      <ul>
+        <li>✅ 120+ hours of HD video lectures</li>
+        <li>✅ Topic-wise notes and assignments</li>
+        <li>✅ Weekly quizzes and full-length tests</li>
+        <li>✅ Doubt solving sessions</li>
+        <li>✅ Access from mobile, tablet, or PC</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="payment" id="paymentSection">
+    <div class="container">
+      <h3>Make Payment</h3>
+      <p>Scan the QR code below to pay ₹4000 via PhonePe:</p>
+      <img src="phonepe-qr.png" alt="PhonePe QR Code" class="qr-img" />
+      <p>📧 After payment, send a screenshot along with your name and email to: <strong>nexttopper@study.com</strong></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Next Topper. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('buyNowBtn').addEventListener('click', () => {
+      document.getElementById('paymentSection').scrollIntoView({ behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
